@@ -1,0 +1,152 @@
+{
+  "trained_at": "2026-12-29T11:57:36.799367+00:00",
+  "best_model_name": "Random Forest Regressor",
+  "target": "log1p(views) evaluated back on original view scale + log scale",
+  "split": {
+    "method": "Strict chronological split by publish_time (no random split, no future leakage)",
+    "total_rows": 15248,
+    "train_rows": 12198,
+    "calibration_rows": 2287,
+    "test_rows": 3050,
+    "train_date_range": "2017-11-07 to 2018-04-25",
+    "test_date_range": "2018-04-25 to 2018-06-13"
+  },
+  "models": {
+    "Random Forest Regressor": {
+      "mae": 473828.4,
+      "rmse": 1738587.3,
+      "r2": 0.3066,
+      "log_mae": 0.5952,
+      "log_rmse": 0.8089,
+      "log_r2": 0.6178,
+      "median_ape_pct": 41.68
+    },
+    "Gradient Boosting Regressor": {
+      "mae": 472288.6,
+      "rmse": 1692167.7,
+      "r2": 0.3431,
+      "log_mae": 0.5976,
+      "log_rmse": 0.8142,
+      "log_r2": 0.6128,
+      "median_ape_pct": 41.79
+    },
+    "Extra Trees Regressor": {
+      "mae": 473571.9,
+      "rmse": 1729414.1,
+      "r2": 0.3139,
+      "log_mae": 0.5975,
+      "log_rmse": 0.81,
+      "log_r2": 0.6168,
+      "median_ape_pct": 42.39
+    }
+  },
+  "engagement_model": {
+    "algorithm": "Gradient Boosting Regressor",
+    "mae": 0.00761,
+    "r2": 0.6738,
+    "recent_avg_baseline_mae": 0.00723
+  },
+  "baselines": {
+    "creator_recent_avg_3": {
+      "mae": 534009.5,
+      "rmse": 1691717.6,
+      "r2": 0.3435,
+      "log_mae": 0.6566,
+      "log_rmse": 0.9137,
+      "log_r2": 0.5124,
+      "median_ape_pct": 45.12
+    },
+    "creator_expanding_avg": {
+      "mae": 504228.8,
+      "rmse": 1579925.5,
+      "r2": 0.4274,
+      "log_mae": 0.6372,
+      "log_rmse": 0.8816,
+      "log_r2": 0.546,
+      "median_ape_pct": 43.31
+    },
+    "heuristic_zero_shot_llm_proxy": {
+      "mae": 753658.2,
+      "rmse": 2013285.3,
+      "r2": 0.0701,
+      "log_mae": 1.0988,
+      "log_rmse": 1.3786,
+      "log_r2": -0.11,
+      "median_ape_pct": 97.14,
+      "note": "Deterministic zero-shot heuristic using category prior + title/tag metadata (proxy for uncalibrated LLM guessing). Set GEMINI_API_KEY and re-run to add live LLM baseline metrics."
+    },
+    "live_llm_baseline": null
+  },
+  "comparison_vs_recent_avg": {
+    "mae_improvement_pct": 11.27,
+    "log_rmse_improvement_pct": 11.47
+  },
+  "interval_calibration": {
+    "nominal_coverage_pct": 80.0,
+    "method": "quantile_gb",
+    "conformal_empirical_coverage_pct": 82.0,
+    "quantile_gb_empirical_coverage_pct": 79.15,
+    "chosen_empirical_coverage_pct": 79.15,
+    "below_interval_pct": 10.75,
+    "above_interval_pct": 10.1,
+    "median_relative_width": 2.57,
+    "q_low_log": -0.9801,
+    "q_high_log": 1.0785
+  },
+  "feature_importances": [
+    {
+      "feature": "log_prev_avg_views_all",
+      "importance": 0.5736
+    },
+    {
+      "feature": "log_prev_avg_views_3",
+      "importance": 0.059
+    },
+    {
+      "feature": "log_category_avg_views_prior",
+      "importance": 0.0398
+    },
+    {
+      "feature": "log_prev_min_views_5",
+      "importance": 0.0324
+    },
+    {
+      "feature": "title_length",
+      "importance": 0.031
+    },
+    {
+      "feature": "log_prev_median_views_5",
+      "importance": 0.0302
+    },
+    {
+      "feature": "days_since_prev_post",
+      "importance": 0.0287
+    },
+    {
+      "feature": "prev_post_count",
+      "importance": 0.0283
+    },
+    {
+      "feature": "tag_count",
+      "importance": 0.0246
+    },
+    {
+      "feature": "publish_hour",
+      "importance": 0.0207
+    },
+    {
+      "feature": "prev_avg_comment_ratio",
+      "importance": 0.0196
+    },
+    {
+      "feature": "prev_avg_engagement_rate_3",
+      "importance": 0.0182
+    }
+  ],
+  "honest_limitations": [
+    "Raw-scale R\u00b2 on viral YouTube views can be modest or noisy because extreme outliers (5M\u201350M+ hits) dominate squared error; log-scale metrics better reflect typical forecast error.",
+    "Training uses the public India YouTube Trending archive (2017\u20132018), which carries trending-feed selection bias.",
+    "Pre-post features cannot anticipate sudden external news events, viral meme cycles, or paid promotion.",
+    "Unless GEMINI_API_KEY is configured, the LLM-guessing baseline is a documented deterministic metadata heuristic proxy rather than a live paid API benchmark."
+  ]
+}

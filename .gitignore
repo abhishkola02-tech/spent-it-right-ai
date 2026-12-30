@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & secrets
+.env
+*.env.local
+backend/.env
+frontend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Runtime local store & oversized raw archive (see README to re-download)
+backend/datasets/processed/campaigns_store.json
+backend/datasets/raw/*.csv
+
+# OS
+.DS_Store
+Thumbs.db

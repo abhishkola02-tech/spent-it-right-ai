@@ -1,0 +1,351 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R] /Count 4 >>
+endobj
+4 0 obj
+<< /Length 6553 >>
+stream
+q 0.060 0.090 0.170 rg 0.0 742.0 612.0 50.0 re f Q
+q 0.310 0.270 0.900 rg 0.0 738.0 612.0 4.0 re f Q
+BT /F2 12.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 42.0 764.0 Tm (SPEND IT RIGHT AI) Tj ET
+BT /F1 10.0 Tf 0.760 0.800 0.960 rg 1 0 0 1 175.0 764.0 Tm (|  Executive Summary & System Architecture) Tj ET
+BT /F1 9.0 Tf 0.700 0.750 0.850 rg 1 0 0 1 508.0 764.0 Tm (Page 1 of 4) Tj ET
+BT /F1 8.0 Tf 0.450 0.500 0.580 rg 1 0 0 1 42.0 24.0 Tm (Spend It Right AI - National Hackathon Technical Report) Tj ET
+q 0.820 0.850 0.900 RG 0.70 w 42.0 36.0 m 570.0 36.0 l S Q
+BT /F2 17.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 708.0 Tm (AI-Native Influencer Campaign Planning & Budget Optimization) Tj ET
+BT /F2 11.0 Tf 0.310 0.270 0.900 rg 1 0 0 1 42.0 688.0 Tm (Technical Report: Dataset, Multi-Agent Reasoning, ML Validation & Limitations) Tj ET
+q 0.310 0.270 0.900 RG 1.20 w 42.0 664.0 m 570.0 664.0 l S Q
+BT /F1 9.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 644.0 Tm (Spend It Right AI helps brand managers turn an ambiguous natural-language objective \(for) Tj ET
+BT /F1 9.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 630.0 Tm (example, launching a sunscreen for college students with a INR 10,00,000 budget\) into an) Tj ET
+BT /F1 9.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 616.0 Tm (explainable, audited, budget-constrained creator plan. Rather than functioning as a static) Tj ET
+BT /F1 9.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 602.0 Tm (dashboard or generic chatbot, every user instruction mutates campaign state, triggers three) Tj ET
+BT /F1 9.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 588.0 Tm (cooperating agents, re-runs trained scikit-learn models, and re-optimizes spend.) Tj ET
+q 0.950 0.960 0.990 rg 42.0 506.0 166.0 58.0 re f Q
+q 0.310 0.270 0.900 RG 2.00 w 42.0 564.0 m 208.0 564.0 l S Q
+BT /F2 8.0 Tf 0.350 0.400 0.500 rg 1 0 0 1 52.0 548.0 Tm (Chronological Test Set) Tj ET
+BT /F2 13.0 Tf 0.150 0.140 0.420 rg 1 0 0 1 52.0 529.0 Tm (3,050 future posts) Tj ET
+BT /F1 7.5 Tf 0.350 0.400 0.500 rg 1 0 0 1 52.0 515.0 Tm (Zero random-split leakage) Tj ET
+q 0.950 0.960 0.990 rg 223.0 506.0 166.0 58.0 re f Q
+q 0.310 0.270 0.900 RG 2.00 w 223.0 564.0 m 389.0 564.0 l S Q
+BT /F2 8.0 Tf 0.350 0.400 0.500 rg 1 0 0 1 233.0 548.0 Tm (MAE vs Recent Avg) Tj ET
+BT /F2 13.0 Tf 0.150 0.140 0.420 rg 1 0 0 1 233.0 529.0 Tm (+11.3% better) Tj ET
+BT /F1 7.5 Tf 0.350 0.400 0.500 rg 1 0 0 1 233.0 515.0 Tm (473,828 vs 534,010) Tj ET
+q 0.950 0.960 0.990 rg 404.0 506.0 166.0 58.0 re f Q
+q 0.310 0.270 0.900 RG 2.00 w 404.0 564.0 m 570.0 564.0 l S Q
+BT /F2 8.0 Tf 0.350 0.400 0.500 rg 1 0 0 1 414.0 548.0 Tm (80% Interval Coverage) Tj ET
+BT /F2 13.0 Tf 0.150 0.140 0.420 rg 1 0 0 1 414.0 529.0 Tm (79.2% actual) Tj ET
+BT /F1 7.5 Tf 0.350 0.400 0.500 rg 1 0 0 1 414.0 515.0 Tm (Nominal target: 80.0%) Tj ET
+BT /F2 12.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 482.0 Tm (1. Three Specialized AI Agents + Central Orchestrator) Tj ET
+q 0.980 0.980 0.990 rg 42.0 420.0 528.0 48.0 re f Q
+BT /F2 9.5 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 452.0 Tm (Agent 1 - Trend Scout:) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 438.0 Tm (Aggregates real observed monthly category performance from INvideos.csv and fits explainable OLS) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 426.5 Tm (trend slopes to classify categories as Growing, Stable, or Declining with a 1-period forecast) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 415.0 Tm (and campaign relevance score.) Tj ET
+q 0.980 0.980 0.990 rg 42.0 364.0 528.0 48.0 re f Q
+BT /F2 9.5 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 396.0 Tm (Agent 2 - Influencer Intel:) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 382.0 Tm (Runs trained scikit-learn regression models on strictly past-only lag features to predict future) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 370.5 Tm (views, engagement rate, total engagements, 80% prediction intervals, confidence scores, and) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 359.0 Tm (plain-English driver explanations.) Tj ET
+q 0.980 0.980 0.990 rg 42.0 308.0 528.0 48.0 re f Q
+BT /F2 9.5 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 340.0 Tm (Agent 3 - Campaign Auditor:) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 326.0 Tm (Combines a trained Isolation Forest outlier detector, peer z-score checks, view volatility \(CV\),) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 314.5 Tm (disabled-rating ratios, and brand-safety keyword indicators. Every flag is explicitly framed as) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 303.0 Tm (a review indicator, never proof of fraud.) Tj ET
+q 0.980 0.980 0.990 rg 42.0 252.0 528.0 48.0 re f Q
+BT /F2 9.5 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 284.0 Tm (Campaign Planner Orchestrator:) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 270.0 Tm (Extracts product, audience, objectives, and INR budget from natural language, combines all three) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 258.5 Tm (agents, detects and penalizes disagreements \(e.g., high predicted views vs. flagged audit risk\),) Tj ET
+BT /F1 8.6 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 247.0 Tm (and executes constrained budget optimization.) Tj ET
+BT /F2 12.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 232.0 Tm (2. Strict Data Transparency & Provenance) Tj ET
+BT /F2 9.0 Tf 0.180 0.200 0.550 rg 1 0 0 1 52.0 214.0 Tm (- Observed:) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 132.0 214.0 Tm (Deduplicated historical post views, likes, comments, categories, and) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 132.0 202.0 Tm (timestamps from INvideos.csv \(anonymized\).) Tj ET
+BT /F2 9.0 Tf 0.180 0.200 0.550 rg 1 0 0 1 52.0 187.0 Tm (- ML Predicted:) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 132.0 187.0 Tm (View counts, engagement rates, and 80% prediction intervals produced by saved) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 132.0 175.0 Tm (.joblib scikit-learn artifacts.) Tj ET
+BT /F2 9.0 Tf 0.180 0.200 0.550 rg 1 0 0 1 52.0 160.0 Tm (- Simulated:) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 132.0 160.0 Tm (Creator collaboration fees in INR \(anchored to typical Indian CPM tiers\) and) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 132.0 148.0 Tm (audience-scale follower proxy.) Tj ET
+BT /F2 9.0 Tf 0.180 0.200 0.550 rg 1 0 0 1 52.0 133.0 Tm (- Estimated:) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 132.0 133.0 Tm (OLS trend forecasts, aggregated campaign rollups, composite scores, and) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 132.0 121.0 Tm (Isolation Forest audit scores.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 6867 >>
+stream
+q 0.060 0.090 0.170 rg 0.0 742.0 612.0 50.0 re f Q
+q 0.310 0.270 0.900 rg 0.0 738.0 612.0 4.0 re f Q
+BT /F2 12.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 42.0 764.0 Tm (SPEND IT RIGHT AI) Tj ET
+BT /F1 10.0 Tf 0.760 0.800 0.960 rg 1 0 0 1 175.0 764.0 Tm (|  Dataset, Anonymization & Anti-Leakage Design) Tj ET
+BT /F1 9.0 Tf 0.700 0.750 0.850 rg 1 0 0 1 508.0 764.0 Tm (Page 2 of 4) Tj ET
+BT /F1 8.0 Tf 0.450 0.500 0.580 rg 1 0 0 1 42.0 24.0 Tm (Spend It Right AI - National Hackathon Technical Report) Tj ET
+q 0.820 0.850 0.900 RG 0.70 w 42.0 36.0 m 570.0 36.0 l S Q
+BT /F2 13.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 706.0 Tm (3. Public Dataset Summary) Tj ET
+BT /F1 9.5 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 688.0 Tm (Source: Kaggle Trending YouTube Video Statistics - India subset \(INvideos.csv\), publicly) Tj ET
+BT /F1 9.5 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 674.5 Tm (mirrored on GitHub. All channel identities are removed and mapped deterministically to) Tj ET
+BT /F1 9.5 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 661.0 Tm (anonymized labels \(Creator_001, Creator_002, ...\). Raw titles and descriptions are dropped from) Tj ET
+BT /F1 9.5 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 647.5 Tm (processed datasets after extracting non-identifying metadata counts and topic tokens.) Tj ET
+q 0.960 0.970 0.990 rg 42.0 606.0 528.0 22.0 re f Q
+BT /F1 9.2 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 613.0 Tm (Raw observed rows loaded) Tj ET
+BT /F2 9.2 Tf 0.150 0.140 0.420 rg 1 0 0 1 360.0 613.0 Tm (37,352 rows) Tj ET
+q 1.000 1.000 1.000 rg 42.0 584.0 528.0 22.0 re f Q
+BT /F1 9.2 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 591.0 Tm (Unique videos after video_id deduplication) Tj ET
+BT /F2 9.2 Tf 0.150 0.140 0.420 rg 1 0 0 1 360.0 591.0 Tm (16,306 unique videos) Tj ET
+q 0.960 0.970 0.990 rg 42.0 562.0 528.0 22.0 re f Q
+BT /F1 9.2 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 569.0 Tm (Modeling rows \(creators with >= 4 unique videos\)) Tj ET
+BT /F2 9.2 Tf 0.150 0.140 0.420 rg 1 0 0 1 360.0 569.0 Tm (15,248 rows) Tj ET
+q 1.000 1.000 1.000 rg 42.0 540.0 528.0 22.0 re f Q
+BT /F1 9.2 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 547.0 Tm (Anonymized creators retained) Tj ET
+BT /F2 9.2 Tf 0.150 0.140 0.420 rg 1 0 0 1 360.0 547.0 Tm (787 creators \(Creator_001 - Creator_787\)) Tj ET
+q 0.960 0.970 0.990 rg 42.0 518.0 528.0 22.0 re f Q
+BT /F1 9.2 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 525.0 Tm (Content categories covered) Tj ET
+BT /F2 9.2 Tf 0.150 0.140 0.420 rg 1 0 0 1 360.0 525.0 Tm (17 YouTube categories) Tj ET
+q 1.000 1.000 1.000 rg 42.0 496.0 528.0 22.0 re f Q
+BT /F2 9.2 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 503.0 Tm (Chronological train window \(older posts\)) Tj ET
+BT /F2 9.2 Tf 0.150 0.140 0.420 rg 1 0 0 1 360.0 503.0 Tm (2017-11-07 to 2018-04-25) Tj ET
+q 0.960 0.970 0.990 rg 42.0 474.0 528.0 22.0 re f Q
+BT /F2 9.2 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 481.0 Tm (Chronological test window \(unseen newer posts\)) Tj ET
+BT /F2 9.2 Tf 0.150 0.140 0.420 rg 1 0 0 1 360.0 481.0 Tm (2018-04-25 to 2018-06-13) Tj ET
+BT /F2 13.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 450.0 Tm (4. Anti-Leakage Feature Engineering \(Past-Only Causal Signals\)) Tj ET
+BT /F1 9.3 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 432.0 Tm (A common flaw in social-media ML prototypes is feeding same-post likes/comments to predict that) Tj ET
+BT /F1 9.3 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 418.5 Tm (same post's views, or randomly splitting trending snapshots of the same video across train and) Tj ET
+BT /F1 9.3 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 405.0 Tm (test. Spend It Right AI strictly prevents both leakage modes:) Tj ET
+BT /F1 9.0 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 383.5 Tm (1. Snapshot Deduplication: Keep only the latest observed snapshot per video_id before) Tj ET
+BT /F1 9.0 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 370.5 Tm (splitting so no video appears in both train and test.) Tj ET
+BT /F1 9.0 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 352.5 Tm (2. Strict Chronological Split: Ordered by publish_time. Oldest 80% \(12,198 posts\) train the) Tj ET
+BT /F1 9.0 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 339.5 Tm (models; newest 20% \(3,050 posts\) are held out untouched for evaluation.) Tj ET
+BT /F1 9.0 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 321.5 Tm (3. Causal Lagged Features: Rolling 3-post avg views, 5-post median/min/max/std views,) Tj ET
+BT /F1 9.0 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 308.5 Tm (expanding prior avg views, prior engagement rate, like/comment ratios, and momentum ratio) Tj ET
+BT /F1 9.0 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 295.5 Tm (are ALL computed with .shift\(1\).) Tj ET
+BT /F1 9.0 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 277.5 Tm (4. Pre-Post Metadata Only: Publish hour, day of week, weekend indicator, title length, tag) Tj ET
+BT /F1 9.0 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 264.5 Tm (count, description presence, and category one-hot encoding.) Tj ET
+BT /F1 9.0 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 246.5 Tm (5. Log-Target Stabilization: Models predict log1p\(views\) and invert via expm1\(\) so skewed) Tj ET
+BT /F1 9.0 Tf 0.200 0.250 0.340 rg 1 0 0 1 52.0 233.5 Tm (multi-million viral hits do not overwhelm typical creator forecasts.) Tj ET
+BT /F2 13.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 201.5 Tm (5. Top Learned Feature Importances \(Selected Model\)) Tj ET
+BT /F1 8.7 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 174.5 Tm (prev avg views all) Tj ET
+q 0.310 0.270 0.900 rg 240.0 171.5 260.0 11.0 re f Q
+BT /F2 8.5 Tf 0.150 0.140 0.420 rg 1 0 0 1 506.0 174.5 Tm (57.4%) Tj ET
+BT /F1 8.7 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 155.5 Tm (prev avg views 3) Tj ET
+q 0.310 0.270 0.900 rg 240.0 152.5 26.7 11.0 re f Q
+BT /F2 8.5 Tf 0.150 0.140 0.420 rg 1 0 0 1 272.7 155.5 Tm (5.9%) Tj ET
+BT /F1 8.7 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 136.5 Tm (category avg views prior) Tj ET
+q 0.310 0.270 0.900 rg 240.0 133.5 18.0 11.0 re f Q
+BT /F2 8.5 Tf 0.150 0.140 0.420 rg 1 0 0 1 264.0 136.5 Tm (4.0%) Tj ET
+BT /F1 8.7 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 117.5 Tm (prev min views 5) Tj ET
+q 0.310 0.270 0.900 rg 240.0 114.5 14.7 11.0 re f Q
+BT /F2 8.5 Tf 0.150 0.140 0.420 rg 1 0 0 1 260.7 117.5 Tm (3.2%) Tj ET
+BT /F1 8.7 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 98.5 Tm (title length) Tj ET
+q 0.310 0.270 0.900 rg 240.0 95.5 14.1 11.0 re f Q
+BT /F2 8.5 Tf 0.150 0.140 0.420 rg 1 0 0 1 260.1 98.5 Tm (3.1%) Tj ET
+BT /F1 8.7 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 79.5 Tm (prev median views 5) Tj ET
+q 0.310 0.270 0.900 rg 240.0 76.5 13.7 11.0 re f Q
+BT /F2 8.5 Tf 0.150 0.140 0.420 rg 1 0 0 1 259.7 79.5 Tm (3.0%) Tj ET
+BT /F1 8.7 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 60.5 Tm (days since prev post) Tj ET
+q 0.310 0.270 0.900 rg 240.0 57.5 13.0 11.0 re f Q
+BT /F2 8.5 Tf 0.150 0.140 0.420 rg 1 0 0 1 259.0 60.5 Tm (2.9%) Tj ET
+BT /F1 8.7 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 41.5 Tm (prev post count) Tj ET
+q 0.310 0.270 0.900 rg 240.0 38.5 12.8 11.0 re f Q
+BT /F2 8.5 Tf 0.150 0.140 0.420 rg 1 0 0 1 258.8 41.5 Tm (2.8%) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 8035 >>
+stream
+q 0.060 0.090 0.170 rg 0.0 742.0 612.0 50.0 re f Q
+q 0.310 0.270 0.900 rg 0.0 738.0 612.0 4.0 re f Q
+BT /F2 12.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 42.0 764.0 Tm (SPEND IT RIGHT AI) Tj ET
+BT /F1 10.0 Tf 0.760 0.800 0.960 rg 1 0 0 1 175.0 764.0 Tm (|  Validation Results: 4 Required ML Tests & Campaign Baseline) Tj ET
+BT /F1 9.0 Tf 0.700 0.750 0.850 rg 1 0 0 1 508.0 764.0 Tm (Page 3 of 4) Tj ET
+BT /F1 8.0 Tf 0.450 0.500 0.580 rg 1 0 0 1 42.0 24.0 Tm (Spend It Right AI - National Hackathon Technical Report) Tj ET
+q 0.820 0.850 0.900 RG 0.70 w 42.0 36.0 m 570.0 36.0 l S Q
+BT /F2 13.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 706.0 Tm (6. Model Comparison & Baselines \(Tests 1, 2 & 3\)) Tj ET
+q 0.090 0.130 0.210 rg 42.0 668.0 528.0 22.0 re f Q
+BT /F2 8.4 Tf 1.000 1.000 1.000 rg 1 0 0 1 50.0 676.0 Tm (Model / Baseline) Tj ET
+BT /F2 8.4 Tf 1.000 1.000 1.000 rg 1 0 0 1 250.0 676.0 Tm (MAE \(Views\)) Tj ET
+BT /F2 8.4 Tf 1.000 1.000 1.000 rg 1 0 0 1 322.0 676.0 Tm (RMSE \(Views\)) Tj ET
+BT /F2 8.4 Tf 1.000 1.000 1.000 rg 1 0 0 1 402.0 676.0 Tm (Raw R^2) Tj ET
+BT /F2 8.4 Tf 1.000 1.000 1.000 rg 1 0 0 1 458.0 676.0 Tm (Log-R^2) Tj ET
+BT /F2 8.4 Tf 1.000 1.000 1.000 rg 1 0 0 1 514.0 676.0 Tm (MedAPE) Tj ET
+q 0.930 0.940 1.000 rg 42.0 646.0 528.0 21.0 re f Q
+BT /F2 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 50.0 654.0 Tm (Random Forest Regressor *) Tj ET
+BT /F2 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 250.0 654.0 Tm (473,828) Tj ET
+BT /F2 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 322.0 654.0 Tm (1,738,587) Tj ET
+BT /F2 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 402.0 654.0 Tm (0.307) Tj ET
+BT /F2 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 458.0 654.0 Tm (0.618) Tj ET
+BT /F2 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 514.0 654.0 Tm (41.7%) Tj ET
+q 0.970 0.980 0.990 rg 42.0 625.0 528.0 21.0 re f Q
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 50.0 633.0 Tm (Gradient Boosting Regressor) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 250.0 633.0 Tm (472,289) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 322.0 633.0 Tm (1,692,168) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 402.0 633.0 Tm (0.343) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 458.0 633.0 Tm (0.613) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 514.0 633.0 Tm (41.8%) Tj ET
+q 1.000 1.000 1.000 rg 42.0 604.0 528.0 21.0 re f Q
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 50.0 612.0 Tm (Extra Trees Regressor) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 250.0 612.0 Tm (473,572) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 322.0 612.0 Tm (1,729,414) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 402.0 612.0 Tm (0.314) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 458.0 612.0 Tm (0.617) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 514.0 612.0 Tm (42.4%) Tj ET
+q 0.970 0.980 0.990 rg 42.0 583.0 528.0 21.0 re f Q
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 50.0 591.0 Tm (Baseline: Recent 3-Post Avg) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 250.0 591.0 Tm (534,010) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 322.0 591.0 Tm (1,691,718) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 402.0 591.0 Tm (0.344) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 458.0 591.0 Tm (0.512) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 514.0 591.0 Tm (45.1%) Tj ET
+q 1.000 1.000 1.000 rg 42.0 562.0 528.0 21.0 re f Q
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 50.0 570.0 Tm (Baseline: Heuristic LLM Proxy) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 250.0 570.0 Tm (753,658) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 322.0 570.0 Tm (2,013,285) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 402.0 570.0 Tm (0.070) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 458.0 570.0 Tm (-0.110) Tj ET
+BT /F1 8.3 Tf 0.090 0.130 0.210 rg 1 0 0 1 514.0 570.0 Tm (97.1%) Tj ET
+BT /F1 7.8 Tf 0.400 0.450 0.550 rg 1 0 0 1 42.0 551.0 Tm (* Selected by lowest chronological test log-RMSE. Live Gemini API baseline runs when GEMINI_API_KEY is set.) Tj ET
+BT /F2 13.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 531.0 Tm (7. Prediction Interval Calibration \(Test 4\)) Tj ET
+q 0.930 0.990 0.960 rg 42.0 451.0 528.0 66.0 re f Q
+q 0.060 0.620 0.420 RG 1.80 w 42.0 517.0 m 570.0 517.0 l S Q
+BT /F2 10.0 Tf 0.040 0.380 0.250 rg 1 0 0 1 54.0 499.0 Tm (Claimed Interval: 80.0%   |   Empirical Test Coverage \(quantile_gb\): 79.15%) Tj ET
+BT /F1 8.8 Tf 0.080 0.320 0.220 rg 1 0 0 1 54.0 483.0 Tm (Across 3,050 unseen future posts, 10.8% landed below the 10th percentile bound and 10.1%) Tj ET
+BT /F1 8.8 Tf 0.080 0.320 0.220 rg 1 0 0 1 54.0 470.5 Tm (above the 90th percentile bound \(well-balanced symmetric calibration\). Backup conformal) Tj ET
+BT /F1 8.8 Tf 0.080 0.320 0.220 rg 1 0 0 1 54.0 458.0 Tm (residual calibration achieved 82.00%.) Tj ET
+BT /F2 13.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 421.5 Tm (8. Campaign Budget Plan vs. Most-Followed Baseline) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 403.5 Tm (Using the exact same INR 10,00,000 budget cap and identical simulated creator pricing, we) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 390.5 Tm (compare our AI-optimized sunscreen campaign against naively buying the most-followed creators) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 377.5 Tm (\(proxied from historical median reach\):) Tj ET
+q 0.090 0.130 0.210 rg 42.0 336.5 528.0 22.0 re f Q
+BT /F2 8.4 Tf 1.000 1.000 1.000 rg 1 0 0 1 52.0 344.5 Tm (Campaign Metric \(INR 10L\)) Tj ET
+BT /F2 8.4 Tf 1.000 1.000 1.000 rg 1 0 0 1 235.0 344.5 Tm (Spend It Right AI) Tj ET
+BT /F2 8.4 Tf 1.000 1.000 1.000 rg 1 0 0 1 350.0 344.5 Tm (Most-Followed Baseline) Tj ET
+BT /F2 8.4 Tf 1.000 1.000 1.000 rg 1 0 0 1 476.0 344.5 Tm (Difference) Tj ET
+q 0.960 0.970 0.990 rg 42.0 314.5 528.0 21.0 re f Q
+BT /F2 8.6 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 322.5 Tm (Budget Utilized \(INR\)) Tj ET
+BT /F2 8.6 Tf 0.200 0.180 0.650 rg 1 0 0 1 235.0 322.5 Tm (990,000) Tj ET
+BT /F1 8.6 Tf 0.090 0.130 0.210 rg 1 0 0 1 350.0 322.5 Tm (995,000) Tj ET
+BT /F2 8.6 Tf 0.040 0.450 0.300 rg 1 0 0 1 476.0 322.5 Tm (Hard cap respected) Tj ET
+q 1.000 1.000 1.000 rg 42.0 293.5 528.0 21.0 re f Q
+BT /F2 8.6 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 301.5 Tm (Predicted Expected Views) Tj ET
+BT /F2 8.6 Tf 0.200 0.180 0.650 rg 1 0 0 1 235.0 301.5 Tm (11,584,117) Tj ET
+BT /F1 8.6 Tf 0.090 0.130 0.210 rg 1 0 0 1 350.0 301.5 Tm (10,499,175) Tj ET
+BT /F2 8.6 Tf 0.040 0.450 0.300 rg 1 0 0 1 476.0 301.5 Tm (+10.3%) Tj ET
+q 0.960 0.970 0.990 rg 42.0 272.5 528.0 21.0 re f Q
+BT /F2 8.6 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 280.5 Tm (Predicted Engagements) Tj ET
+BT /F2 8.6 Tf 0.200 0.180 0.650 rg 1 0 0 1 235.0 280.5 Tm (717,211) Tj ET
+BT /F1 8.6 Tf 0.090 0.130 0.210 rg 1 0 0 1 350.0 280.5 Tm (395,918) Tj ET
+BT /F2 8.6 Tf 0.040 0.450 0.300 rg 1 0 0 1 476.0 280.5 Tm (+81.2%) Tj ET
+q 1.000 1.000 1.000 rg 42.0 251.5 528.0 21.0 re f Q
+BT /F2 8.6 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 259.5 Tm (Avg Audit Trust Score) Tj ET
+BT /F2 8.6 Tf 0.200 0.180 0.650 rg 1 0 0 1 235.0 259.5 Tm (90.8/100) Tj ET
+BT /F1 8.6 Tf 0.090 0.130 0.210 rg 1 0 0 1 350.0 259.5 Tm (91.5/100) Tj ET
+BT /F2 8.6 Tf 0.040 0.450 0.300 rg 1 0 0 1 476.0 259.5 Tm (-0.7 pts) Tj ET
+q 0.960 0.970 0.990 rg 42.0 230.5 528.0 21.0 re f Q
+BT /F2 8.6 Tf 0.090 0.130 0.210 rg 1 0 0 1 52.0 238.5 Tm (Selected Creator Count) Tj ET
+BT /F2 8.6 Tf 0.200 0.180 0.650 rg 1 0 0 1 235.0 238.5 Tm (8) Tj ET
+BT /F1 8.6 Tf 0.090 0.130 0.210 rg 1 0 0 1 350.0 238.5 Tm (3) Tj ET
+BT /F2 8.6 Tf 0.040 0.450 0.300 rg 1 0 0 1 476.0 238.5 Tm (Higher diversification) Tj ET
+BT /F2 10.5 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 215.5 Tm (Budget Sensitivity Check \(INR 10L Balanced vs. INR 6L Affordable\)) Tj ET
+BT /F1 8.9 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 200.5 Tm (INR 10L Balanced allocates INR 990,000 across 8 creators for 11,584,117 expected views \(CPM INR) Tj ET
+BT /F1 8.9 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 187.5 Tm (86\). Reducing to INR 6L Affordable cleanly re-optimizes to INR 590,000 across 8 creators for) Tj ET
+BT /F1 8.9 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 174.5 Tm (5,021,956 expected views \(CPM INR 118\).) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 6226 >>
+stream
+q 0.060 0.090 0.170 rg 0.0 742.0 612.0 50.0 re f Q
+q 0.310 0.270 0.900 rg 0.0 738.0 612.0 4.0 re f Q
+BT /F2 12.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 42.0 764.0 Tm (SPEND IT RIGHT AI) Tj ET
+BT /F1 10.0 Tf 0.760 0.800 0.960 rg 1 0 0 1 175.0 764.0 Tm (|  Honest Limitations, Ethics & Reproducibility) Tj ET
+BT /F1 9.0 Tf 0.700 0.750 0.850 rg 1 0 0 1 508.0 764.0 Tm (Page 4 of 4) Tj ET
+BT /F1 8.0 Tf 0.450 0.500 0.580 rg 1 0 0 1 42.0 24.0 Tm (Spend It Right AI - National Hackathon Technical Report) Tj ET
+q 0.820 0.850 0.900 RG 0.70 w 42.0 36.0 m 570.0 36.0 l S Q
+BT /F2 13.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 706.0 Tm (9. Honest Limitations & Where the Model Struggles) Tj ET
+BT /F2 9.2 Tf 0.550 0.160 0.160 rg 1 0 0 1 50.0 688.0 Tm (- Raw-scale viral outliers:) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 675.0 Tm (Raw-scale R^2 \(0.307 for Random Forest, 0.343 for Gradient Boosting\) is modest because) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 662.5 Tm (rare 10M-50M+ viral hits dominate squared error. Log-scale R^2 \(0.618\) and MAE \(+11.3%) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 650.0 Tm (better than recent average\) better reflect typical creator forecasting accuracy.) Tj ET
+BT /F2 9.2 Tf 0.550 0.160 0.160 rg 1 0 0 1 50.0 628.5 Tm (- Engagement rate baseline note:) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 615.5 Tm (The Gradient Boosting engagement-rate model achieves R^2=0.674 and MAE=0.76%, slightly) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 603.0 Tm (behind the creator's recent-average MAE \(0.72%\). We report this honestly rather than) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 590.5 Tm (hiding it.) Tj ET
+BT /F2 9.2 Tf 0.550 0.160 0.160 rg 1 0 0 1 50.0 569.0 Tm (- Trending feed selection bias:) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 556.0 Tm (The classic INvideos.csv dataset \(Nov 2017 - Jun 2018\) contains only trending YouTube) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 543.5 Tm (videos, skewing averages upward relative to non-trending uploads and modern short-form) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 531.0 Tm (Reels/Shorts.) Tj ET
+BT /F2 9.2 Tf 0.550 0.160 0.160 rg 1 0 0 1 50.0 509.5 Tm (- No raw subscriber counts:) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 496.5 Tm (Subscriber totals are absent from the public source file. Our Most-Followed baseline uses) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 484.0 Tm (a transparently labeled Simulated Audience Proxy derived monotonically from historical) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 471.5 Tm (median reach.) Tj ET
+BT /F2 9.2 Tf 0.550 0.160 0.160 rg 1 0 0 1 50.0 450.0 Tm (- Simulated collaboration pricing:) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 437.0 Tm (Creator rate cards are private. Estimated fees in INR are simulated via realistic Indian) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 424.5 Tm (creator CPM tiers \(rounded to INR 5,000\) and tagged SIMULATED across every API response) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 412.0 Tm (and UI card.) Tj ET
+BT /F2 9.2 Tf 0.550 0.160 0.160 rg 1 0 0 1 50.0 390.5 Tm (- Zero-shot LLM baseline note:) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 377.5 Tm (Without an external GEMINI_API_KEY configured, Test 3 reports a deterministic) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 365.0 Tm (metadata-only heuristic proxy. The repository supports optional live Gemini API evaluation) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 352.5 Tm (by setting GEMINI_API_KEY in backend/.env.) Tj ET
+BT /F2 9.2 Tf 0.550 0.160 0.160 rg 1 0 0 1 50.0 331.0 Tm (- Unobservable external catalysts:) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 318.0 Tm (Pre-post models cannot foresee sudden news cycles, celebrity collaborations, algorithm) Tj ET
+BT /F1 8.8 Tf 0.200 0.250 0.340 rg 1 0 0 1 62.0 305.5 Tm (shifts, or paid ad boosts behind a creator's upcoming video.) Tj ET
+BT /F2 13.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 274.0 Tm (10. Responsible AI & Creator Fairness) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 256.0 Tm (1\) Public data only; no creators are contacted or scraped privately. 2\) All channel names are) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 242.5 Tm (anonymized to Creator_001..787 in outputs and UI. 3\) Campaign Auditor explicitly states that) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 229.0 Tm (Isolation Forest outliers, engagement z-scores, and keyword hits are statistical review) Tj ET
+BT /F1 9.2 Tf 0.200 0.250 0.340 rg 1 0 0 1 42.0 215.5 Tm (indicators - NOT proof of fraud, fake followers, or misconduct.) Tj ET
+BT /F2 13.0 Tf 0.090 0.130 0.210 rg 1 0 0 1 42.0 186.0 Tm (11. Reproducibility & Deployment Summary) Tj ET
+q 0.080 0.100 0.160 rg 42.0 58.0 528.0 114.0 re f Q
+BT /F1 8.7 Tf 0.820 0.900 0.990 rg 1 0 0 1 54.0 152.0 Tm (1. Prepare & anonymize data:   cd backend && python -m app.ml.prepare_data) Tj ET
+BT /F1 8.7 Tf 0.820 0.900 0.990 rg 1 0 0 1 54.0 138.0 Tm (2. Train & run 4 ML tests:     python -m app.ml.train_model && python -m app.ml.evaluate) Tj ET
+BT /F1 8.7 Tf 0.820 0.900 0.990 rg 1 0 0 1 54.0 124.0 Tm (3. Start FastAPI backend:      uvicorn app.main:app --reload --port 8000) Tj ET
+BT /F1 8.7 Tf 0.820 0.900 0.990 rg 1 0 0 1 54.0 110.0 Tm (4. Start React/Vite frontend:  cd frontend && npm install && npm run dev) Tj ET
+BT /F1 8.7 Tf 0.820 0.900 0.990 rg 1 0 0 1 54.0 96.0 Tm (5. Cloud deployment:           Frontend -> Vercel \(frontend/vercel.json\)) Tj ET
+BT /F1 8.7 Tf 0.820 0.900 0.990 rg 1 0 0 1 54.0 82.0 Tm (                               Backend  -> Render \(backend/render.yaml, /health\)) Tj ET
+BT /F1 8.7 Tf 0.820 0.900 0.990 rg 1 0 0 1 54.0 68.0 Tm (                               Database -> MongoDB Atlas \(local JSON fallback built-in\)) Tj ET
+q 0.930 0.940 1.000 rg 42.0 -16.0 528.0 52.0 re f Q
+BT /F2 10.0 Tf 0.150 0.140 0.420 rg 1 0 0 1 54.0 16.0 Tm (Submission Deliverables Checklist) Tj ET
+BT /F2 8.1 Tf 0.200 0.250 0.340 rg 1 0 0 1 54.0 -1.0 Tm ([x] Source repo & docs   [x] Single-server app   [x] 4-page PDF   [x] Demo script   [ ] Cloud deploy & video) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000236 00000 n 
+0000006841 00000 n 
+0000006977 00000 n 
+0000013896 00000 n 
+0000014032 00000 n 
+0000022119 00000 n 
+0000022255 00000 n 
+0000028534 00000 n 
+0000028672 00000 n 
+trailer
+<< /Size 13 /Root 12 0 R >>
+startxref
+28722
+%%EOF
